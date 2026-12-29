@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm a Marine Corps combat veteran (two deployments) moving into IT support, help desk, and service desk work. I founded **Oak Glen Tech Solutions**, a disabled veteran-owned IT and cybersecurity business in Yucaipa, CA, and I'm studying cybersecurity at the University of Texas at San Antonio (BBA, expected 2028).
+I'm a Marine Corps combat veteran moving into IT support, help desk, and service desk work. I founded **Oak Glen Tech Solutions**, a disabled veteran-owned IT and cybersecurity business in Yucaipa, CA, and I'm studying cybersecurity at the University of Texas at San Antonio (BBA, expected 2028).
 
 - Troubleshoot Windows 11, macOS, Linux, Microsoft 365, Wi-Fi, and VPN issues.
 - Assess endpoints, user accounts, and MFA coverage, then document findings and fixes.
