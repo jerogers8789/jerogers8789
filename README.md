@@ -20,6 +20,7 @@ I learn hands-on. I run my home internet through an OPNsense firewall on Proxmox
 | [Home Network: OPNsense on Proxmox](https://github.com/jerogers8789/homelab-opnsense-proxmox) | Live home internet through an OPNsense firewall VM on Proxmox, with DNS filtering on the firewall and a TP-Link access point |
 | [Active Directory Home Lab](https://github.com/jerogers8789/ad-home-lab) | Isolated Windows Server and Windows 11 domain on Proxmox: AD DS, DNS, OUs, users, groups, password resets, unlocks, GPO, and ServiceNow-style tickets (in progress, Dec 2026) |
 | [Sample Security Assessment Report](https://github.com/jerogers8789/sample-security-assessment-report) | A fictional, redacted sample of the report my small-business security assessments produce |
+| [Post-Quantum File Encryption Toolkit](https://github.com/jerogers8789/post-quantum-toolkit) | Go command-line tool that encrypts files and folders with ML-KEM-768 and AES-256-GCM, with tamper detection, safe key handling, fuzzing, and CI on Linux and Windows |
 | [Email Security Checker](https://github.com/jerogers8789/email-security-checker) | Bash tool that audits a domain's SPF, DKIM, and DMARC records and flags misconfigurations, with offline tests and CI |
 
 ## Private Client Toolkits
