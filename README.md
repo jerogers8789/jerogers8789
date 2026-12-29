@@ -17,7 +17,7 @@ I learn hands-on. I run my home internet through an OPNsense firewall on Proxmox
 
 | Project | What it shows |
 | --- | --- |
-| [Home Network: OPNsense on Proxmox](https://github.com/jerogers8789/homelab-opnsense-proxmox) | Live home internet through an OPNsense firewall VM on Proxmox, with a TP-Link access point and Pi-hole DNS filtering |
+| [Home Network: OPNsense on Proxmox](https://github.com/jerogers8789/homelab-opnsense-proxmox) | Live home internet through an OPNsense firewall VM on Proxmox, with DNS filtering on the firewall and a TP-Link access point |
 | [Active Directory Home Lab](https://github.com/jerogers8789/ad-home-lab) | Isolated Windows Server and Windows 11 domain on Proxmox: AD DS, DNS, OUs, users, groups, password resets, unlocks, GPO, and ServiceNow-style tickets (in progress, Dec 2026) |
 | [Sample Security Assessment Report](https://github.com/jerogers8789/sample-security-assessment-report) | A fictional, redacted sample of the report my small-business security assessments produce |
 
@@ -63,4 +63,4 @@ Built for Oak Glen Tech Solutions customer visits. **Demo on request.**
 [![Portfolio](https://img.shields.io/badge/Portfolio-100000?logo=github&logoColor=white)](https://jerogers8789.github.io/Personal_Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremiah-rogers-58221838b)
 
-Business contact: je.rogers@oakglentech.com
+Business: [oakglentech.com](https://oakglentech.com)
